@@ -1,9 +1,262 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <title> My site! </title>
-    </head>
-    <body>
-        <h1> This is my GitHub Pages Website!</h1>
-    </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erik W. W. Goh</title>
+  <meta name="description" content="Erik W. W. Goh studies learning environments where people and AI agents learn with, and from, each other.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="wrap nav">
+      <a class="brand" href="#top">Erik W. W. Goh</a>
+      <ul>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Human and AI learning · AI in education · continual learning</p>
+      <h1>Environments where people and AI agents learn together</h1>
+      <p class="lede">
+        I want to build learning environments where students and AI agents learn with, and from, each other,
+        so that the same course advances research on how people learn and on how agents learn.
+      </p>
+      <p class="meta">
+        M.S. Computer Science (Machine Learning), Georgia Tech, 2026 ·
+        Long-term research affiliate, <a href="https://dilab.gatech.edu/">Design Intelligence Lab</a> ·
+        <strong>Applying to PhD programs for Fall 2027</strong>
+      </p>
+      <div class="links">
+        <a class="btn" href="https://scholar.google.com/citations?user=wxGMO0EAAAAJ">Google Scholar</a>
+        <a class="btn" href="https://github.com/svn0000">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ewg0000">LinkedIn</a>
+        <a class="btn" href="mailto:erik.gwl@gmail.com">Email</a>
+      </div>
+      <p class="facts">2 first-author peer-reviewed papers, both oral presentations · 2 co-first-author manuscripts on LLM planning and multi-agent orchestration · 10+ years building learning at scale</p>
+    </section>
+
+    <section id="vision" class="block">
+      <h2>Research vision</h2>
+      <p class="intro">
+        For much of my career I built the ways people learn: foundational courses for a university
+        flipped-classroom programme, educational games, and examination systems for government bodies.
+        Many teaching methods were designed for a world without AI, and the answer is more than handing
+        students a commercial chatbot. Bloom's taxonomy gives one way to ground the rethinking: if AI carries
+        part of the work of remembering and applying, learners can spend more time analysing, evaluating
+        and creating, and build foundational knowledge through those tasks rather than ahead of them.
+      </p>
+      <p class="intro">
+        I want open-ended environments, such as games, models, simulations and online course spaces,
+        that help learners meet learning objectives, and that each cohort improves with AI as the
+        technology advances. Such an environment is also a research platform for how people and agents
+        learn from each other. The benefit runs both ways:
+      </p>
+
+      <div class="mutual">
+        <div>
+          <p class="tag">Agents learn from people</p>
+          <p>An agent learns from students' instruction and interaction across a course, so the lab can test continual learning: offline (“dreaming”) consolidation, weight updates, and whether a correction revises the underlying rule and is kept after later lessons.</p>
+        </div>
+        <div>
+          <p class="tag">People learn by teaching agents</p>
+          <p>Students teach a custom agent that does not yet know the course content, drawing on the protégé effect. The question is whether they learn more when the agent genuinely learns and retains what they teach than when its ignorance is scripted.</p>
+        </div>
+      </div>
+
+      <figure class="map" aria-label="How people, agents and the course environment connect">
+        <svg viewBox="0 0 720 250" role="img" aria-labelledby="map-title">
+          <title id="map-title">Students and an agent learn from each other inside a course environment that carries over between cohorts</title>
+          <defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" class="arrowhead"/>
+            </marker>
+          </defs>
+          <rect class="env" x="20" y="14" width="560" height="222" rx="14"/>
+          <text class="env-t" x="40" y="40">Course environment · game, model, simulation or online space</text>
+
+          <rect class="node" x="50" y="88" width="170" height="78" rx="10"/>
+          <text class="node-k" x="135" y="120" text-anchor="middle">Students</text>
+          <text class="node-t" x="135" y="142" text-anchor="middle">learn by teaching</text>
+
+          <rect class="core" x="380" y="88" width="170" height="78" rx="10"/>
+          <text class="node-k" x="465" y="120" text-anchor="middle">AI agent</text>
+          <text class="node-t" x="465" y="142" text-anchor="middle">learns continually</text>
+
+          <path class="edge" d="M220 110 L378 110" marker-end="url(#arr)"/>
+          <text class="edge-t" x="300" y="100" text-anchor="middle">instruction, feedback</text>
+          <path class="edge" d="M380 146 L222 146" marker-end="url(#arr)"/>
+          <text class="edge-t" x="300" y="166" text-anchor="middle">questions, mistakes</text>
+
+          <text class="node-t" x="300" y="214" text-anchor="middle">each cohort diagnoses and improves what it inherits</text>
+
+          <path class="edge" d="M580 120 C660 120 660 220 580 222" marker-end="url(#arr)"/>
+          <text class="edge-t" x="612" y="110">next</text>
+          <text class="edge-t" x="612" y="124">cohort</text>
+        </svg>
+        <figcaption>One course, two learners. Students practise higher-order skills by teaching and improving an agent and the environment; the agent and environment carry over so the next cohort builds on them.</figcaption>
+      </figure>
+
+      <h3 class="sub">Three directions</h3>
+      <div class="cards">
+        <article class="card">
+          <p class="tag">Agents</p>
+          <h3>Agents that learn from human instruction</h3>
+          <p>Teach an agent a synthetic-rule course absent from its training data, using only what students receive: a few examples, questions and corrective feedback. Test whether a correction changes the rule the agent holds, not only its next answer, and whether it lasts.</p>
+          <p class="refs">Builds on <a href="#p-tmk">structured knowledge for planning</a></p>
+        </article>
+        <article class="card">
+          <p class="tag">People</p>
+          <h3>People who learn by teaching agents</h3>
+          <p>Teachable agents run from Betty's Brain and SimStudent to LLM peers whose novice knowledge is configured rather than learned. I want to test whether teaching an agent that really learns gives students more than one whose gaps are scripted.</p>
+          <p class="refs">Builds on <a href="#p-orch">multi-agent orchestration in VERA</a></p>
+        </article>
+        <article class="card">
+          <p class="tag">Courses</p>
+          <h3>Courses that improve cohort after cohort</h3>
+          <p>AI-assisted programming lets students build the tools they learn with. Each cohort could create or refine them, for example a shared record of what model configurations have been tried in a deep learning class, so the course improves with every iteration.</p>
+          <p class="refs">Builds on <a href="#p-mitl">machine-in-the-loop analysis</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="block">
+      <h2>Research projects</h2>
+
+      <article class="project" id="p-tmk">
+        <div class="project-head">
+          <h3>Structured knowledge for LLM planning</h3>
+          <p class="where">Design Intelligence Lab, Georgia Tech · with John Kos and Ashok Goel · 2025–present</p>
+        </div>
+        <p>Language models plan far better when people supply the right knowledge, but they do not yet acquire it themselves. We tested whether explicitly represented domain knowledge, as Task-Method-Knowledge (TMK) models, helps models plan, using PlanBench to separate reasoning from retrieval. On opaque Blocksworld tasks, TMK raised o1's accuracy from 31.5% to 97.3% and exposed a performance inversion in reasoning models. Gains varied across models, and we reported regressions alongside improvements.</p>
+        <p class="takeaway">Because the knowledge was handed to the model, the next question is whether an agent can learn it from instruction and keep it.</p>
+        <p class="refs">Paper: <a href="#p4">[4]</a> · <a href="https://arxiv.org/abs/2602.03900">arXiv</a></p>
+      </article>
+
+      <article class="project" id="p-orch">
+        <div class="project-head">
+          <h3>Human-grounded evaluation of multi-agent systems</h3>
+          <p class="where">Design Intelligence Lab, Georgia Tech · with John Kos and Ashok Goel · 2025–present</p>
+        </div>
+        <p>For VERA, the lab's learning environment for scientific modelling, I built an orchestration framework that routes a learner's question to the most suitable specialist agent, comparing centralised and decentralised orchestration with plain-text and TMK agent descriptions. We ran the study as an optional course assignment: 243 participants wrote development and held-out questions, and the best configuration reached 96.5% Macro-F1 on held-out routing. When I found an early baseline lacked the newer system's deferral support, I reran the comparison.</p>
+        <p class="takeaway">The study showed me how readily a course lends itself to research, and to comparing like with like.</p>
+        <p class="refs">Paper: <a href="#p3">[3]</a> (under review) · I also extend VERA and its <a href="https://www.ai.gatech.edu/news/georgia-techs-jill-watson-outperforms-chatgpt-real-classrooms">Jill Watson</a>-based “Ask Jill” assistant, which students use in real classes.</p>
+      </article>
+
+      <article class="project" id="p-mitl">
+        <div class="project-head">
+          <h3>Machine-in-the-loop analysis of learning at scale</h3>
+          <p class="where">OMSCS, Georgia Tech · with David Joyner and Ana Rusch · 2024–2025</p>
+        </div>
+        <p>I led a pipeline that combines LLM-generated themes, sentence embeddings and clustering with the team's grounded-theory coding, so that people review where model and human analyses diverge. It produced a validated corpus of 1,004 records across 14 platforms. Both manuscripts were first rejected elsewhere; I reworked them from the reviews into two first-author papers with oral presentations.</p>
+        <p class="takeaway">Computation can direct human attention without giving up qualitative rigour, the skill needed to analyse what students and agents say to each other at scale.</p>
+        <p class="refs">Papers: <a href="#p1">[1]</a>, <a href="#p2">[2]</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Learning under hard physical constraints</h3>
+          <p class="where">VIP: Responsible AI for Decision Making, Georgia Tech · with Pascal Van Hentenryck; guided by Michael Klamkin · 2025–2026</p>
+        </div>
+        <p>I wrote a mixed-integer DC optimal power flow model with line switching in Gurobi, which became the team's base model, then trained neural networks to predict power-flow solutions. On the 89-bus PEGASE system, a Lagrangian-dual model reduced power-balance violations at similar accuracy, while enforcing the penalty from the first epoch destabilised training.</p>
+        <p class="takeaway">A learned model has to learn the rules of its world, and how it learns them depends on training dynamics.</p>
+      </article>
+    </section>
+
+    <section id="publications" class="block">
+      <h2>Publications</h2>
+      <h3 class="sub">Peer-reviewed</h3>
+      <ol class="pubs">
+        <li id="p1"><span class="pid">[1]</span>
+          <div><strong>E. W. W. Goh</strong>, X. Wang, D. A. Joyner, A. M. Rusch.
+          <span class="title">Examining Discourse in a Large Online Education Program: A Machine-in-the-Loop Approach.</span>
+          <em>ACM SIGCSE Technical Symposium (SIGCSE TS 2026)</em>, St. Louis, MO. Oral presentation.
+          <a class="pill" href="https://dl.acm.org/doi/10.1145/3770762.3772514">DOI</a></div></li>
+        <li id="p2"><span class="pid">[2]</span>
+          <div><strong>E. W. W. Goh</strong>, A. M. Rusch, X. Wang, D. A. Joyner.
+          <span class="title">Public Perceptions and Communications of a Large Online Graduate Program.</span>
+          <em>IEEE DEMOcon 2025</em>. Oral presentation.
+          <a class="pill" href="https://doi.org/10.1109/DEMOcon65705.2025.11282841">DOI</a></div></li>
+      </ol>
+      <h3 class="sub">Preprints and manuscripts under review</h3>
+      <ol class="pubs">
+        <li id="p3"><span class="pid">[3]</span>
+          <div><strong>E. W. W. Goh</strong>*, J. Kos*, A. Goel.
+          <span class="title">From Scenarios to Orchestration: Eliciting User Questions to Design Multi-Agent AI Systems.</span>
+          Under review at <em>ACM CHI</em>, 2026.</div></li>
+        <li id="p4"><span class="pid">[4]</span>
+          <div><strong>E. W. W. Goh</strong>*, J. Kos*, A. Goel.
+          <span class="title">Knowledge Model Prompting Increases LLM Performance on Planning Tasks.</span>
+          <em>arXiv:2602.03900</em>, 2026.
+          <a class="pill" href="https://arxiv.org/abs/2602.03900">arXiv</a>
+          <a class="pill" href="https://arxiv.org/pdf/2602.03900">PDF</a></div></li>
+      </ol>
+      <p class="note">* co-first authors</p>
+    </section>
+
+    <section id="news" class="block">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time>Spring 2026</time> <span>Guest lecture, “Knowledge Models and LLMs”, CS 7637 Knowledge-Based AI, Georgia Tech.</span></li>
+        <li><time>Feb 2026</time> <span>Oral presentation at ACM SIGCSE TS 2026 on machine-in-the-loop discourse analysis.</span></li>
+        <li><time>Feb 2026</time> <span>Preprint: <a href="https://arxiv.org/abs/2602.03900">Knowledge Model Prompting Increases LLM Performance on Planning Tasks</a>.</span></li>
+        <li><time>2026</time> <span>Elected Full Member of Sigma Xi, The Scientific Research Honor Society.</span></li>
+        <li><time>Jul 2025</time> <span>Oral presentation at IEEE DEMOcon 2025.</span></li>
+      </ul>
+    </section>
+
+    <section id="background" class="block">
+      <h2>Background</h2>
+      <div class="two">
+        <div>
+          <h3 class="sub">Building learning, then applied ML</h3>
+          <dl class="timeline">
+            <dt>2018–present</dt>
+            <dd><strong>Dentsu</strong>, Director, Creative Technology, APAC. Wrote the proposal for and won six-figure Microsoft funding for a document classification system combining OCR, embeddings, LLMs and expert systems; it grew into a seven-figure internal investment. Lead a distributed AI Center of Excellence.</dd>
+            <dt>2013–2018</dt>
+            <dd><strong>Education technology</strong>, Singapore. Directed production for a <a href="https://govinsider.asia/intl-en/article/singapore-spends-75-million-to-flip-classrooms">S$75M flipped-classroom programme</a> at Nanyang Technological University, growing the team from 7 to 50; built learning and examination systems for the Monetary Authority of Singapore and the Institute of Banking and Finance; built educational games; co-founded an EdTech startup.</dd>
+          </dl>
+        </div>
+        <div>
+          <h3 class="sub">Education</h3>
+          <dl class="timeline">
+            <dt>2024–2026</dt>
+            <dd><strong>Georgia Institute of Technology</strong>, M.S. Computer Science, Machine Learning specialization (GPA 3.9), completed alongside full-time work.</dd>
+            <dt>2020–2023</dt>
+            <dd><strong>Thomas Edison State University</strong>, B.A. Mathematics and Computer Science (GPA 3.8).</dd>
+          </dl>
+          <h3 class="sub">Teaching, honors and service</h3>
+          <ul class="plain">
+            <li>Guest lecturer, CS 7637 Knowledge-Based AI, Georgia Tech (2026)</li>
+            <li>Full Member, Sigma Xi (2026)</li>
+            <li>Sub-reviewer, IAAI (2026)</li>
+            <li>Earlier research: NASA RASC-AL lunar operations team (2024); Georgia Energyshed, DoE-sponsored (2023)</li>
+          </ul>
+          <h3 class="sub">Methods and tools</h3>
+          <p class="small">Python, PyTorch, Hugging Face, scikit-learn, PyMC, Gurobi, SLURM · LLM agents (RAG, multi-agent orchestration) and evaluation · knowledge representation (TMK, HTN, BDI) · constraint-aware neural networks · Bayesian inference · qualitative methods (grounded theory, inter-rater reliability)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="block contact">
+      <h2>Contact</h2>
+      <p>I am looking for a PhD advisor whose group builds learning systems and tests them with real learners, human or artificial. If that sounds like your lab, I would be glad to talk.</p>
+      <p><a href="mailto:erik.gwl@gmail.com">erik.gwl@gmail.com</a> · <a href="https://scholar.google.com/citations?user=wxGMO0EAAAAJ">Google Scholar</a> · <a href="https://www.linkedin.com/in/ewg0000">LinkedIn</a> · <a href="https://github.com/svn0000">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Last updated December 2026.</p>
+  </footer>
+</body>
 </html>
