@@ -47,32 +47,16 @@
 
     <section id="vision" class="block">
       <p class="intro">
-        For much of my career I built the ways people learn: foundational courses for a university
-        flipped-classroom programme, educational games, and examination systems for government bodies.
-        Many teaching methods were designed for a world without AI, and the answer is more than handing
-        students a commercial chatbot. Bloom's taxonomy gives one way to ground the rethinking: if AI carries
-        part of the work of remembering and applying, learners can spend more time analysing, evaluating
-        and creating, and build foundational knowledge through those tasks rather than ahead of them.
-      </p>
-      <p class="intro">
-        I want open-ended environments, such as games, models, simulations and online course spaces,
-        that help learners meet learning objectives, and that each cohort improves with AI as the
-        technology advances. Such an environment is also a research platform for how people and agents
-        learn from each other. The benefit runs both ways:
+        Chatbots that answer for students do the very work that builds understanding. AI could instead free
+        learners for the analysing, evaluating and creating at the top of Bloom's taxonomy, and AI coding tools
+        can now build a working game or simulation from a description. I'm interested in environments built
+        with the goal of learning, with explicit rules and recorded states, actions and outcomes, so learning
+        can be measured for people and AI agents alike. They can start as a course forum or a small turn-based
+        game and grow into richer 2D or 3D worlds. When a game's rules are invented, whatever an agent learns
+        there is genuinely new.
       </p>
 
-      <div class="mutual">
-        <div>
-          <p class="tag">Agents learn from people</p>
-          <p>An agent learns from students' instruction and interaction across a course, so the lab can test continual learning: offline (“dreaming”) consolidation, weight updates, and whether a correction revises the underlying rule and is kept after later lessons.</p>
-        </div>
-        <div>
-          <p class="tag">People learn by teaching agents</p>
-          <p>Students teach a custom agent that does not yet know the course content, drawing on the protégé effect. The question is whether they learn more when the agent genuinely learns and retains what they teach than when its ignorance is scripted.</p>
-        </div>
-      </div>
-
-      <figure class="map" aria-label="How people, agents and the course environment connect">
+      <figure class="map" aria-label="How people, agents and the environment connect">
         <svg viewBox="0 0 620 300" role="img" aria-labelledby="map-title">
           <title id="map-title">A teacher agent scaffolds students and informs a learner agent; students and the learner agent teach and question each other</title>
           <defs>
@@ -81,7 +65,7 @@
             </marker>
           </defs>
           <rect class="env" x="20" y="14" width="580" height="272" rx="14"/>
-          <text class="env-t" x="40" y="40">Course environment · game, model, simulation or online space</text>
+          <text class="env-t" x="40" y="40">Environment built with the goal of learning · forum, turn-based game, simulation</text>
 
           <rect class="node" x="50" y="62" width="190" height="70" rx="10"/>
           <text class="node-k" x="145" y="92" text-anchor="middle">Teacher agent</text>
@@ -104,27 +88,26 @@
 
           <path class="edge dashed" d="M240 97 L378 97" marker-end="url(#arr)"/>
         </svg>
-        <figcaption>Two kinds of agents. A teacher agent, such as an LLM tutor or Jill Watson, scaffolds students and can also inform the learner agent (dotted). The learner agent learns from what students teach it, and its questions and mistakes push students to explain.</figcaption>
+        <figcaption>A teacher agent (i.e. LLM, Jill Watson) scaffolds students; a learner agent learns from the environment and from students.</figcaption>
       </figure>
 
-      <h3 class="sub">Three directions</h3>
       <div class="cards">
         <article class="card">
-          <p class="tag">Agents</p>
-          <h3>Agents that learn from human instruction and interaction</h3>
-          <p>Teach an agent a synthetic-rule course absent from its training data, using only what students receive: a few examples, questions and corrective feedback. Test whether a correction changes the rule the agent holds, not only its next answer, and whether it lasts.</p>
-          <p class="refs">Builds on <a href="#p-tmk">structured knowledge for planning</a></p>
-        </article>
-        <article class="card">
           <p class="tag">People</p>
-          <h3>People who learn by teaching agents</h3>
-          <p>Teachable agents run from Betty's Brain and SimStudent to LLM peers whose novice knowledge is configured rather than learned. I want to test whether teaching an agent that really learns gives students more than one whose gaps are scripted.</p>
+          <h3>People who learn in environments</h3>
+          <p>Which environment features and partners, peers or AI agents, help people learn and stay engaged? That includes teaching an agent that is as new to the game as the student, rather than one that only pretends not to know.</p>
           <p class="refs">Builds on <a href="#p-orch">multi-agent orchestration in VERA</a></p>
         </article>
         <article class="card">
-          <p class="tag">Courses</p>
-          <h3>Courses that improve cohort after cohort</h3>
-          <p>AI-assisted programming lets students build the tools they learn with. Each cohort could create or refine them, for example a shared record of what model configurations have been tried in a deep learning class, so the course improves with every iteration.</p>
+          <p class="tag">Agents</p>
+          <h3>Agents that learn from environments and human interaction</h3>
+          <p>Can agents ground long-horizon plans in an environment's rules, state and feedback, and in people's corrections, and later keep what they learn by updating their weights? Rule variants test whether an agent learned the principle or memorised the moves.</p>
+          <p class="refs">Builds on <a href="#p-tmk">structured knowledge for planning</a></p>
+        </article>
+        <article class="card">
+          <p class="tag">Measurement</p>
+          <h3>Measuring learning at scale</h3>
+          <p>Traces collected each semester, analysed with machine-in-the-loop methods, measure learning for both people and agents. They also become a dataset for training and evaluating agents.</p>
           <p class="refs">Builds on <a href="#p-mitl">machine-in-the-loop analysis</a></p>
         </article>
       </div>
