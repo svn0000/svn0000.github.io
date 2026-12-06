@@ -58,7 +58,7 @@
 
       <figure class="map" aria-label="How people, agents and the environment connect">
         <svg viewBox="0 0 620 300" role="img" aria-labelledby="map-title">
-          <title id="map-title">A teacher agent scaffolds students and informs a learner agent; students and the learner agent teach and question each other</title>
+          <title id="map-title">Teacher agent, learner agent and students exchange in both directions inside a learning environment</title>
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M0,0 L10,5 L0,10 z" class="arrowhead"/>
@@ -69,7 +69,7 @@
 
           <rect class="node" x="50" y="62" width="190" height="70" rx="10"/>
           <text class="node-k" x="145" y="92" text-anchor="middle">Teacher agent</text>
-          <text class="node-t" x="145" y="114" text-anchor="middle">LLMs, Jill Watson</text>
+          <text class="node-t" x="145" y="114" text-anchor="middle">e.g. LLMs, Jill Watson</text>
 
           <rect class="core" x="380" y="62" width="190" height="70" rx="10"/>
           <text class="node-k" x="475" y="92" text-anchor="middle">Learner agent</text>
@@ -79,19 +79,19 @@
           <text class="node-k" x="310" y="224" text-anchor="middle">Students</text>
           <text class="node-t" x="310" y="245" text-anchor="middle">learn with and by teaching</text>
 
-          <path class="edge" d="M150 134 L255 194" marker-end="url(#arr)"/>
+          <path class="edge" d="M152 136 L255 194" marker-start="url(#arr)" marker-end="url(#arr)"/>
           <text class="edge-t" x="60" y="170">scaffolds, guides</text>
 
           <path class="edge" d="M368 194 L460 136" marker-start="url(#arr)" marker-end="url(#arr)"/>
           <text class="edge-t" x="430" y="172">instruction, feedback</text>
           <text class="edge-t" x="430" y="188">questions, mistakes</text>
 
-          <path class="edge dashed" d="M240 97 L378 97" marker-end="url(#arr)"/>
+          <path class="edge dashed" d="M243 97 L377 97" marker-start="url(#arr)" marker-end="url(#arr)"/>
         </svg>
-        <figcaption>A teacher agent (i.e. LLM, Jill Watson) scaffolds students; a learner agent learns from the environment and from students.</figcaption>
+        <figcaption>A teacher agent (e.g. LLMs, Jill Watson) scaffolds students; a learner agent learns from the environment and from students.</figcaption>
       </figure>
 
-      <div class="cards">
+      <div class="cards cards-2">
         <article class="card">
           <p class="tag">People</p>
           <h3>People who learn in environments</h3>
@@ -103,12 +103,6 @@
           <h3>Agents that learn from environments and human interaction</h3>
           <p>Can agents ground long-horizon plans in an environment's rules, state and feedback, and in people's corrections, and later keep what they learn by updating their weights? Rule variants test whether an agent learned the principle or memorised the moves.</p>
           <p class="refs">Builds on <a href="#p-tmk">structured knowledge for planning</a></p>
-        </article>
-        <article class="card">
-          <p class="tag">Measurement</p>
-          <h3>Measuring learning at scale</h3>
-          <p>Traces collected each semester, analysed with machine-in-the-loop methods, measure learning for both people and agents. They also become a dataset for training and evaluating agents.</p>
-          <p class="refs">Builds on <a href="#p-mitl">machine-in-the-loop analysis</a></p>
         </article>
       </div>
     </section>
