@@ -83,21 +83,6 @@ h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin: 0 0 18px; max-width: 24ch;
 .news li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 6px 0; }
 .news time { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
 
-/* map */
-.map { margin: 24px 0 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
-.map svg { width: 100%; height: auto; display: block; }
-.map .env { fill: none; stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 5 4; }
-.map .env-t { fill: var(--muted); font: 500 13px var(--sans); }
-.map .core { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
-.map .core-t { fill: var(--text); font: 600 15px var(--sans); }
-.map .node { fill: var(--bg); stroke: var(--line); stroke-width: 1.5; }
-.map .node-k { fill: var(--accent); font: 600 14px var(--sans); }
-.map .node-t { fill: var(--muted); font: 13px var(--sans); }
-.map .edge { fill: none; stroke: var(--muted); stroke-width: 1.4; }
-.map .edge.dashed { stroke-dasharray: 4 4; }
-.map .edge-t { fill: var(--muted); font: italic 12px var(--sans); }
-.map .arrowhead { fill: var(--muted); }
-.map figcaption { font-size: .88rem; color: var(--muted); margin-top: 10px; }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .cards-2 { grid-template-columns: repeat(2, 1fr); }
@@ -142,5 +127,4 @@ h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin: 0 0 18px; max-width: 24ch;
   .nav ul { display: none; }
   .hero { padding-top: 40px; }
   .news li { grid-template-columns: 1fr; gap: 0; }
-  .map { padding: 10px; }
 }

@@ -56,41 +56,6 @@
         there is genuinely new.
       </p>
 
-      <figure class="map" aria-label="How people, agents and the environment connect">
-        <svg viewBox="0 0 620 300" role="img" aria-labelledby="map-title">
-          <title id="map-title">Teacher agent, learner agent and students exchange in both directions inside a learning environment</title>
-          <defs>
-            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-              <path d="M0,0 L10,5 L0,10 z" class="arrowhead"/>
-            </marker>
-          </defs>
-          <rect class="env" x="20" y="14" width="580" height="272" rx="14"/>
-          <text class="env-t" x="40" y="40">Environment built with the goal of learning · forum, turn-based game, simulation</text>
-
-          <rect class="node" x="50" y="62" width="190" height="70" rx="10"/>
-          <text class="node-k" x="145" y="92" text-anchor="middle">Teacher agent</text>
-          <text class="node-t" x="145" y="114" text-anchor="middle">e.g. LLMs, Jill Watson</text>
-
-          <rect class="core" x="380" y="62" width="190" height="70" rx="10"/>
-          <text class="node-k" x="475" y="92" text-anchor="middle">Learner agent</text>
-          <text class="node-t" x="475" y="114" text-anchor="middle">learns from students</text>
-
-          <rect class="node" x="215" y="196" width="190" height="66" rx="10"/>
-          <text class="node-k" x="310" y="224" text-anchor="middle">Students</text>
-          <text class="node-t" x="310" y="245" text-anchor="middle">learn with and by teaching</text>
-
-          <path class="edge" d="M152 136 L255 194" marker-start="url(#arr)" marker-end="url(#arr)"/>
-          <text class="edge-t" x="60" y="170">scaffolds, guides</text>
-
-          <path class="edge" d="M368 194 L460 136" marker-start="url(#arr)" marker-end="url(#arr)"/>
-          <text class="edge-t" x="430" y="172">instruction, feedback</text>
-          <text class="edge-t" x="430" y="188">questions, mistakes</text>
-
-          <path class="edge dashed" d="M243 97 L377 97" marker-start="url(#arr)" marker-end="url(#arr)"/>
-        </svg>
-        <figcaption>A teacher agent (e.g. LLMs, Jill Watson) scaffolds students; a learner agent learns from the environment and from students.</figcaption>
-      </figure>
-
       <div class="cards cards-2">
         <article class="card">
           <p class="tag">People</p>
@@ -131,7 +96,7 @@
           <h3>Human-grounded evaluation of multi-agent systems</h3>
           <p class="where">Design Intelligence Lab, Georgia Tech · with John Kos and Ashok Goel · 2025–present</p>
         </div>
-        <p>For VERA, the lab's learning environment for scientific modelling, I built an orchestration framework that routes a learner's question to the most suitable specialist agent, comparing centralised and decentralised orchestration with plain-text and TMK agent descriptions. We ran the study as an optional course assignment: 243 participants wrote development and held-out questions, and the best configuration reached 96.5% Macro-F1 on held-out routing. When I found an early baseline lacked the newer system's deferral support, I reran the comparison.</p>
+        <p>For VERA, the lab's learning environment for scientific modelling, I built an orchestration framework that routes a learner's question to the most suitable specialist agent, and we compared different ways of orchestrating and describing those agents. We ran the study as an optional course assignment, with students writing the questions used to design and evaluate the system.</p>
         <p class="takeaway">The study showed me how readily a course lends itself to research, and to comparing like with like.</p>
         <p class="refs">Paper: <a href="#p3">[3]</a> (under review) · We are researching how to orchestrate agents in VERA, including <a href="https://www.ai.gatech.edu/news/georgia-techs-jill-watson-outperforms-chatgpt-real-classrooms">Jill Watson</a>, which draws on the system's documentation to help learners navigate and scaffold their work in an open-ended scientific modelling environment.</p>
       </article>
