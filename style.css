@@ -59,10 +59,12 @@ h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin: 0 0 18px; max-width: 24ch;
 .meta { color: var(--muted); font-size: .95rem; margin: 0 0 22px; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn {
-  display: inline-block; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px;
   background: var(--surface); color: var(--text); font-size: .9rem; font-weight: 500;
 }
 .btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.btn svg { width: 16px; height: 16px; flex: none; fill: currentColor; }
+.btn svg.stroke { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 
 /* subtle facts line */
 .facts { margin: 22px 0 0; font-size: .82rem; color: var(--muted); max-width: 70ch; }
